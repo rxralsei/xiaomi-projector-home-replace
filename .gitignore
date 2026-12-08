@@ -1,0 +1,31 @@
+# 构建产物
+prototype/build/
+prototype/dist/
+*.apk
+*.aab
+*.dex
+*.class
+
+# 签名密钥 —— 绝对不要提交
+*.keystore
+*.jks
+*.p12
+
+# IDE / 系统文件
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# 渲染预览（本地生成）
+README.preview.html
+
+# 设备备份与分析（含版权材料，不入库）
+backup/
+analysis/
